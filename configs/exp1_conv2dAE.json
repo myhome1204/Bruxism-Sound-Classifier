@@ -1,0 +1,35 @@
+{
+  
+  "model_name": "conv2d_logmel",
+  "lr": 0.0005,
+  "epochs": 100,
+  "batch_size": 16,
+  "loss_fn": "mse",
+  "optimizer": "adam",
+  "metrics": ["mse"],
+
+  "monitor": "val_loss",
+  "mode": "min",
+  "verbose": 1,
+  "early_stop_min_delta": 0.001,
+  "early_stop_patience": 5,
+
+  "learning_rate_min_delta": 0.0001,
+  "learning_rate_patience": 3,
+
+  "check_file_path": "outputs/Conv2DAutoEncoder/checkpoints/conv2d_logmel.keras",
+  "csv_file_path": "logs/csv/conv2d_logmel.csv",
+
+  "mlflow_log_path": "logs/mlflow/Conv2DAutoEncoder/mlruns",
+
+  "logging_path": "logs/logging/conv2d_logmel_run.log",
+  "logging_basic_level": "DEBUG",
+  "logging_console_level": "INFO",
+  "logging_file_level": "INFO",
+
+  "model_save_path" : "outputs/Conv2DAutoEncoder",
+
+  "plot_save_path" : "outputs/Conv2DAutoEncoder/plots/"
+
+  
+}

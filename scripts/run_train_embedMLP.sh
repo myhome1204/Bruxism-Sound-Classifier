@@ -1,0 +1,1 @@
+python main.py --config configs/exp1_embedMLP.json

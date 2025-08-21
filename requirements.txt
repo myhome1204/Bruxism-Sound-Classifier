@@ -1,0 +1,36 @@
+# tensorflow-gpu==2.10.0
+# tensorflow_hub==0.13.0
+# keras==2.10.0                 
+# protobuf==3.19.6     
+# audiomentations<=0.33.0
+# numpy==1.23.5
+# scipy==1.10.1
+# pandas==1.5.3
+# scikit-learn==1.2.2
+# librosa==0.10.1
+# soundfile==0.12.1
+# pydub==0.25.1
+# matplotlib==3.7.1
+# tqdm==4.66.1
+# tensorboard==2.10.1           
+# mlflow==2.12.1
+
+
+tensorflow==2.16.1
+tensorflow_hub==0.13.0
+audiomentations<=0.33.0
+
+numpy==1.24.4
+scipy==1.10.1
+pandas==1.5.3
+scikit-learn==1.2.2
+librosa==0.10.1
+soundfile==0.12.1
+pydub==0.25.1
+matplotlib==3.7.1
+tqdm==4.66.1
+mlflow==2.12.1
+python-dotenv==1.0.1
+
+umap-learn==0.5.3
+hdbscan==0.8.33
